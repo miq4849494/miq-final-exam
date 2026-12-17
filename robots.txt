@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://exam.miqmath.co.kr/sitemap.xml
